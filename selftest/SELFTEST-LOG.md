@@ -1576,3 +1576,5 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
   Not run: 3, 6, 8, 9. Check 5 (OCR) persistent FAIL since 10-05 (known, no new failure). RAM guard wrote 06:15Z (alive); checkpoint 1_svrOnsx7MRztm2U8LN05fX1ggCiKUTa current.
 - 2026-11-28T12:20Z pass176: 5 of 5 run checks pass. 1 PANEL INBOX pass (new 0). 2 PROBE pass (selftest-probe-2026112806 answered 06:42Z; selftest-probe-2026112812 planted 12:17Z, due answer at the 12:41Z runner). 4 PC ALIVE pass (uptime file 12:16Z). 7 MAIL WATCH pass (last check 11:16Z, 60 min). 10 USAGE GOVERNOR pass (allowed, seven_day; context 521k of 1,000,000, autocompact at 784k).
   Not run: 3, 6, 8, 9. Check 5 (OCR) persistent FAIL since 10-05 (known, no new failure). RAM guard wrote 12:04Z (alive); checkpoint 1_svrOnsx7MRztm2U8LN05fX1ggCiKUTa current.
+
+- pass177 2026-11-28T18:18Z: checks 1 panel inbox OK, 2 probe planted (answer due 18:41Z), 4 PC alive OK (uptime 18:12Z), 7 mail watch OK (18:10Z), 10 governor OK (allowed, context 227k). Not run: 3, 5 (known failing since 10-05), 6, 8, 9. 5 of 5 run checks passing.

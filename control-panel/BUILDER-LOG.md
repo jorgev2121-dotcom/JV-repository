@@ -1267,3 +1267,5 @@
 - 2026-11-28T17:17Z WATCH pass: nothing new.
 
 - 2026-11-28T17:42Z RUNNER pass: panel empty, allowed.
+
+- 2026-11-28T18:18Z WATCH pass: self-test 5 of 5, probe planted.
