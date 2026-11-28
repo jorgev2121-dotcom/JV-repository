@@ -1081,3 +1081,5 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-11-28T21:42Z RUNNER: Drive heartbeat 2142Z written, panel empty, rate allowed, context 437k. Nothing blocked.
 
 - 2026-11-28T22:17Z WATCH: nothing new, no alerts.
+
+- 2026-11-28T22:43Z RUNNER: Drive heartbeat 2243Z written, panel empty, rate allowed, context 493k. Checkpoint refreshed (new id 1tTm56ndJMRUGTDncANgTsHnQSNDyz7de, old 1hOuhqgsL0IM_8r4n0NgqC285zgmzHXz2 trashed). Nothing blocked.
