@@ -1578,3 +1578,5 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
   Not run: 3, 6, 8, 9. Check 5 (OCR) persistent FAIL since 10-05 (known, no new failure). RAM guard wrote 12:04Z (alive); checkpoint 1_svrOnsx7MRztm2U8LN05fX1ggCiKUTa current.
 
 - pass177 2026-11-28T18:18Z: checks 1 panel inbox OK, 2 probe planted (answer due 18:41Z), 4 PC alive OK (uptime 18:12Z), 7 mail watch OK (18:10Z), 10 governor OK (allowed, context 227k). Not run: 3, 5 (known failing since 10-05), 6, 8, 9. 5 of 5 run checks passing.
+
+- pass177 addendum 2026-11-28T18:42Z: check 2 probe answered within 25 min, passing.
