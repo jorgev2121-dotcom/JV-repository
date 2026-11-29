@@ -1592,3 +1592,4 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 7 mail watch: last check 05:16Z, 60 min (PASS)
 - 10 usage governor: allowed, seven_day, context 281k (PASS)
 - Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
+- Addendum 06:42Z: selftest-probe-2026112906 answered by reply-selftest-probe-2026112906 (probe PASS, 25 min).
