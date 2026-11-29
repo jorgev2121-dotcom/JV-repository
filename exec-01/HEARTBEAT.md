@@ -1133,3 +1133,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 2026-11-29T18:43Z RUNNER 18:41Z: heartbeat written, probe answered, allowed seven_day, context 344k
 2026-11-29T19:18Z WATCH 19:16Z: panel empty; Gmail only a Zapier newsletter (ignored); Outbox routine only; Outlook connector still refused (Jorge sign-in)
 2026-11-29T19:43Z RUNNER 19:41Z: heartbeat written, panel empty, allowed seven_day, context 395k
+2026-11-29T20:18Z WATCH 20:16Z: panel empty; Gmail none new; Outbox routine only; Outlook still needs Jorge sign-in
