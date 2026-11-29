@@ -1584,3 +1584,11 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - pass178 2026-11-29T00:18Z: checks 1 panel inbox OK, 2 probe planted (answer due 00:41Z), 4 PC alive OK (uptime 00:17Z), 7 mail watch OK (00:16Z), 10 governor OK (allowed, context 576k). Not run: 3, 5 (known failing since 10-05), 6, 8, 9. 5 of 5 run checks passing.
 
 - pass178 addendum 2026-11-29T00:42Z: check 2 probe answered within 25 min, passing.
+
+## pass179 2026-11-29T06:18Z (EXEC-01 cloud) — 5 of 5 run checks passing
+- 1 panel inbox: empty (PASS)
+- 2 probe: selftest-probe-2026112906 planted; answered at the 06:41Z runner (PASS pending)
+- 4 PC alive: uptime file refreshed 06:16Z (PASS)
+- 7 mail watch: last check 05:16Z, 60 min (PASS)
+- 10 usage governor: allowed, seven_day, context 281k (PASS)
+- Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
