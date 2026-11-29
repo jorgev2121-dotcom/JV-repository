@@ -1130,3 +1130,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 2026-11-29T17:18Z WATCH 17:16Z: Outlook BLOCKED (connector sign-in); Gmail none; panel empty; Outbox routine only
 2026-11-29T17:43Z RUNNER 17:41Z: heartbeat written, panel empty, allowed seven_day, context 288k. Outlook connector still awaiting Jorge re-sign-in (alerted once)
 2026-11-29T18:19Z WATCH 18:16Z + SELF-TEST pass181 5 of 5; probe planted; Outlook still blocked; MS account notices relayed once
+2026-11-29T18:43Z RUNNER 18:41Z: heartbeat written, probe answered, allowed seven_day, context 344k
