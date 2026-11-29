@@ -1331,3 +1331,4 @@
 2026-11-29T15:43Z · runner · allowed · no queue changes · panel inbox empty · blocked: none new
 2026-11-29T16:18Z · watch · allowed · nothing new
 2026-11-29T16:43Z · runner · allowed · no queue changes · panel inbox empty · blocked: none new
+2026-11-29T17:18Z · watch · allowed · blocked: Outlook connector needs re-sign-in
