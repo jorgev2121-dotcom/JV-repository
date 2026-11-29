@@ -1089,3 +1089,5 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-11-28T23:42Z RUNNER: Drive heartbeat 2342Z written, panel empty, rate allowed, context 552k. Nothing blocked.
 
 - 2026-11-29T00:18Z WATCH + self-test pass178: nothing new, no alerts.
+
+- 2026-11-29T00:42Z RUNNER: Drive heartbeat 0042Z written, probe 2026112900 answered (check 2 passing, 00:18Z to 00:42Z), rate allowed, context 613k. Nothing blocked.
