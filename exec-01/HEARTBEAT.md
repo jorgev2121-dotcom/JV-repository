@@ -1120,3 +1120,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-11-29T12:18Z WATCH + SELF-TEST pass180: Burn Rate receipt relayed once; probe planted.
 - 2026-11-29T12:43Z RUNNER: Drive heartbeat 1243Z written, probe answered, rate limit allowed, context 663k. No GREEN items to run.
 - 2026-11-29T13:17Z WATCH: nothing new (own relay copy seen in Outlook, ignored; panel empty; Outbox routine; SYNC-01 lane open).
+- 2026-11-29T13:43Z RUNNER: Drive heartbeat 1342Z written, panel empty, rate limit allowed, context 721k. Checkpoint refreshed: new id 1oYWekZ2qs6Rh2Xio7EQHKJ4xUpBYgsFh (old 1tTm56... trashed).
