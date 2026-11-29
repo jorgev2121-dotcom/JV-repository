@@ -1146,3 +1146,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 2026-11-29T07:17Z government-account message notice (Gmail), surfaced in chat only, details not read
 2026-11-29T12:18Z EXECUTED-WITH-PROOF Burn Rate (manual run 07:00 ET, schedule not installed) relayed once by push + Gmail
 2026-11-29T17:18Z OUTLOOK BLOCKED: Microsoft 365 connector auth error (device not found), 2 tries. Relayed once by push+Gmail. Gmail/Drive/panel fine, nothing new there
+2026-11-29T18:19Z Microsoft account notices (verification + password reset) seen in Gmail; relayed once by Gmail, no codes opened or logged. Outlook still refused, Jorge sign-in needed
