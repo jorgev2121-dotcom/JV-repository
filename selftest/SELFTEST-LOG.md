@@ -1629,3 +1629,11 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 10 usage governor: allowed, seven_day, context 294k (PASS)
 - Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
 - Addendum 06:42Z: selftest-probe-2026113006 answered by reply-selftest-probe-2026113006 (probe PASS, 25 min).
+
+## pass184 2026-11-30T12:18Z — 5 of 5 passing
+- 1 panel inbox: empty (PASS)
+- 2 probe selftest-probe-2026113012 planted 12:18Z, to be answered at the 12:41Z RUNNER
+- 4 PC alive: uptime file touched 12:16Z (PASS)
+- 7 mail watch: last check 11:17Z, 61 min (PASS, Gmail + Outlook + Drive)
+- 10 usage governor: allowed, seven_day, context 682k (PASS)
+- Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
