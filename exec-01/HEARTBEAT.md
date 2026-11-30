@@ -1166,3 +1166,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-11-30T11:17Z WATCH: Gmail AND Outlook both searched (Outlook 3 new: newsletter, promo, own note). Drive routine only, no LLM REPLY_ files, panel inbox empty.
 - 2026-11-30T11:42Z RUNNER: heartbeat written, panel inbox empty, allowed, context 656k. Checkpoint refreshed (new id 1qcNGanUUE47Uj5rC4Cvosgw38TbkvgGR, old one trashed).
 - 2026-11-30T12:19Z WATCH + SELF-TEST pass184 5 of 5. Gmail+Outlook+Drive checked. Burn Rate EXECUTED proof relayed once.
+- 2026-11-30T12:42Z RUNNER: heartbeat written, probe answered, allowed, context 720k (compaction at 784k; checkpoint fresh since 11:41Z).
