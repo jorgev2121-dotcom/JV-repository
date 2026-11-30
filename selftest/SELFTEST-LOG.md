@@ -1646,3 +1646,4 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 7 mail watch: last check 17:18Z, 60 min (PASS, Gmail + Outlook + Drive)
 - 10 usage governor: allowed, seven_day, context 457k (PASS)
 - Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
+- Addendum 18:43Z: selftest-probe-2026113018 answered by reply-selftest-probe-2026113018 (probe PASS, 26 min).
