@@ -1619,3 +1619,4 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 7 mail watch: last check 23:16Z, 60 min (PASS, Gmail+Drive only; Outlook connector awaiting Jorge sign-in)
 - 10 usage governor: allowed, seven_day, context 623k (PASS)
 - Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
+- Addendum 00:42Z: selftest-probe-2026113000 answered by reply-selftest-probe-2026113000 (probe PASS, 25 min).
