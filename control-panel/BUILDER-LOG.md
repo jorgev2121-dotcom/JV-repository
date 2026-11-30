@@ -1362,3 +1362,4 @@
 2026-11-30T11:43Z · runner · checkpoint refreshed · panel inbox empty · allowed
 2026-11-30T12:43Z · runner · probe answered · panel inbox otherwise empty · allowed
 - 2026-11-30 13:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
+- 2026-11-30 14:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
