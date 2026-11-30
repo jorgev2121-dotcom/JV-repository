@@ -1164,3 +1164,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-11-30T10:17Z WATCH: Gmail clear, Drive routine only (signoff file grew 562 to 622 bytes, routine daily file), panel inbox empty. Outlook still BLOCKED.
 - 2026-11-30T10:42Z RUNNER: heartbeat written, panel inbox empty, allowed, context 508k. Outlook RESTORED, catch-up of 92 messages done.
 - 2026-11-30T11:17Z WATCH: Gmail AND Outlook both searched (Outlook 3 new: newsletter, promo, own note). Drive routine only, no LLM REPLY_ files, panel inbox empty.
+- 2026-11-30T11:42Z RUNNER: heartbeat written, panel inbox empty, allowed, context 656k. Checkpoint refreshed (new id 1qcNGanUUE47Uj5rC4Cvosgw38TbkvgGR, old one trashed).
