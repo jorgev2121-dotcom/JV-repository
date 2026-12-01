@@ -1380,3 +1380,4 @@
 - 2026-12-01 05:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
 - 2026-12-01 06:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
 - 2026-12-01 07:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
+- 2026-12-01 08:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
