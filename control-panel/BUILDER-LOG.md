@@ -1387,3 +1387,4 @@
 - 2026-12-01 12:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Calendly reconnect waiting on Jorge)
 - 2026-12-01 13:43Z · budget allowed · items 1 of 1 (owner OCR request, helpers 4, 2 done) · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
 - 2026-12-01 14:43Z · budget allowed · items 1 of 1 (owner print package done) · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Eli title, Calendly)
+- 2026-12-01 15:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Eli title, Calendly)
