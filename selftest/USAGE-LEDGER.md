@@ -460,3 +460,4 @@
 2026-12-01 08:43Z | allowed | seven_day | context 650k
 2026-12-01 09:43Z | allowed | seven_day | context 692k
 2026-12-01 10:43Z | allowed | seven_day | context 746k
+- 2026-12-01 11:43Z usage allowed (seven_day)
