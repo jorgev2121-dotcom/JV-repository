@@ -1226,3 +1226,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-12-01 16:43Z · RUNNER · heartbeat 1iq9vgvy8XKMP9tL0MfIWxaLDAP0Rx4aZ · panel inbox empty · usage allowed
 - 2026-12-01 17:19Z · WATCH · ARRIVAL relayed: County reviewed Unit 29 plans · rest routine (MeetQ queue mails, Grok, marketing) · panel inbox empty
 - 2026-12-01 17:43Z · RUNNER · heartbeat 11j-INMiQnODNPRAFMS-UteSs1D0avjcD · panel inbox empty · usage allowed
+- 2026-12-01T18:19Z WATCH 18:16Z: Gmail 0, Outlook routine only, panel inbox 0, Drive routine only; probe selftest-probe-2026120118 planted v1; PC heartbeat fresh (18:16:34Z). (cloud)

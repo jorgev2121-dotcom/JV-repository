@@ -1672,3 +1672,11 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 10 usage governor: allowed (PASS)
 - Not run: 3, 6, 8, 9. Check 5 OCR still failing since 10-05 (known).
 - Addendum 12:43Z: selftest-probe-2026120112 answered by reply-selftest-probe-2026120112 (probe PASS, 25 min). Pass190 now 5 of 5 run checks passing.
+
+## pass191 - 2026-12-01T18:19Z (WATCH 18:16Z)
+- Check 1 panel inbox: PASS (0 new)
+- Check 2 probe: PLANTED selftest-probe-2026120118 v1, answer due at 18:41Z RUNNER
+- Check 4 PC alive: PASS (_UPTIME-HEARTBEAT.md modified 18:16:34Z, under 30 min)
+- Check 7 mail watch: PASS
+- Check 10 usage governor: PASS (allowed)
+- Checks 3,6,8,9 not run; Check 5 OCR known-failing since 10-05.
