@@ -1189,3 +1189,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 2026-11-30T22:43Z RUNNER: panel inbox empty, usage allowed, Drive heartbeat written, queue held (RED); awaiting Jorge on Microsoft password reset | EXEC-01
 2026-11-30T23:18Z WATCH: nothing new; Outlook still reads after MS reset; panel inbox empty | EXEC-01
 2026-11-30T23:43Z RUNNER: panel inbox empty, usage allowed, Drive heartbeat written, queue held (RED) | EXEC-01
+2026-12-01T00:18Z WATCH+SELFTEST: nothing new in mail/Outbox; probe selftest-probe-2026120100 planted | EXEC-01

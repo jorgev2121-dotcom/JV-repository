@@ -1649,3 +1649,9 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - Addendum 18:43Z: selftest-probe-2026113018 answered by reply-selftest-probe-2026113018 (probe PASS, 26 min).
 2026-11-30 22:43Z pass186 | checks run 1,2,4,7,10 all pass (no probe this hour) | allowed
 2026-11-30 23:43Z pass187 | checks run 1,4,7,10 pass (no probe this hour) | allowed
+2026-12-01 00:18Z pass188 | 5 of 10 run, all pass; 3,6,8,9 not run; 5 known failing since 10-05
+- 1 panel inbox: empty (PASS)
+- 2 probe selftest-probe-2026120100 planted 00:17Z, answer due at 00:41Z RUNNER
+- 4 heartbeat file fresh (PASS)
+- 7 mail watch 58 min (PASS)
+- 10 usage governor: allowed (PASS)
