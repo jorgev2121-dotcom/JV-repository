@@ -449,3 +449,4 @@
 2026-11-30T12:19Z allowed seven_day context 682k
 2026-11-30T12:43Z allowed seven_day context 720k
 - 2026-11-30 18:18Z self-test pass185, ctx 457k, status allowed
+2026-12-01 00:43Z | allowed | seven_day | context 254k
