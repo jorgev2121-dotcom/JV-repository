@@ -1224,3 +1224,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-12-01 15:43Z · RUNNER · heartbeat 1myjJ9qmXPLQcuRNOsLPI0RTbJSKqTOYM · panel inbox empty · usage allowed
 - 2026-12-01 16:18Z · WATCH · no job arrivals. Jorge is in the County MeetQ queue (Structural, Environmental and Building supervisors, 10:51-11:06 ET). Family mail: Manny asks Jorge to take their mother to a nephrologist visit Wed 12-09 8:40 AM (not relayed, Jorge sees it in his inbox). Rest routine · panel inbox empty
 - 2026-12-01 16:43Z · RUNNER · heartbeat 1iq9vgvy8XKMP9tL0MfIWxaLDAP0Rx4aZ · panel inbox empty · usage allowed
+- 2026-12-01 17:19Z · WATCH · ARRIVAL relayed: County reviewed Unit 29 plans · rest routine (MeetQ queue mails, Grok, marketing) · panel inbox empty
