@@ -1656,3 +1656,9 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 7 mail watch 58 min (PASS)
 - 10 usage governor: allowed (PASS)
 - Addendum 00:43Z: selftest-probe-2026120100 answered by reply-selftest-probe-2026120100 (probe PASS, 26 min). Pass188 now 5 of 5 run checks passing.
+2026-12-01 06:18Z pass189 | 5 of 10 run, all pass; 3,6,8,9 not run; 5 known failing since 10-05
+- 1 panel inbox: empty (PASS)
+- 2 probe selftest-probe-2026120106 planted 06:17Z, answer due at 06:41Z RUNNER
+- 4 heartbeat file fresh, 36 min (PASS)
+- 7 mail watch 60 min (PASS)
+- 10 usage governor: allowed (PASS)

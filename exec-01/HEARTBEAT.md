@@ -1201,3 +1201,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 2026-12-01T04:43Z RUNNER: panel inbox empty, usage allowed, Drive heartbeat written, queue held (RED) | EXEC-01
 2026-12-01T05:18Z WATCH: nothing new (daily signoff file rolled to 12-01, routine) | EXEC-01
 2026-12-01T05:43Z RUNNER: panel inbox empty, usage allowed, Drive heartbeat written, queue held (RED) | EXEC-01
+2026-12-01T06:18Z WATCH+SELFTEST: nothing new; probe selftest-probe-2026120106 planted | EXEC-01
