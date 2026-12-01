@@ -1384,3 +1384,4 @@
 - 2026-12-01 09:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
 - 2026-12-01 10:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
 - 2026-12-01 11:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only
+- 2026-12-01 12:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Calendly reconnect waiting on Jorge)

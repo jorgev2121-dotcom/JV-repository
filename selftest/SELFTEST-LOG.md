@@ -1671,3 +1671,4 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 7 mail watch 62 min (PASS)
 - 10 usage governor: allowed (PASS)
 - Not run: 3, 6, 8, 9. Check 5 OCR still failing since 10-05 (known).
+- Addendum 12:43Z: selftest-probe-2026120112 answered by reply-selftest-probe-2026120112 (probe PASS, 25 min). Pass190 now 5 of 5 run checks passing.
