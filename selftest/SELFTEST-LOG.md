@@ -1662,3 +1662,4 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 - 4 heartbeat file fresh, 36 min (PASS)
 - 7 mail watch 60 min (PASS)
 - 10 usage governor: allowed (PASS)
+- Addendum 06:43Z: selftest-probe-2026120106 answered by reply-selftest-probe-2026120106 (probe PASS, 26 min). Pass189 now 5 of 5 run checks passing.
