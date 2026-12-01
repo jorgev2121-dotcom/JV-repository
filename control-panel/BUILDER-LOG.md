@@ -1390,3 +1390,4 @@
 - 2026-12-01 15:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Eli title, Calendly)
 - 2026-12-01 16:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Eli title, Calendly)
 - 2026-12-01 17:43Z · budget allowed · items 0 of 0 · panel unchanged · queue held (RED) · blocked: Jorge yes-items only (Eli title, Calendly, County result)
+2026-12-01T18:43Z · RUNNER 18:41Z · budget allowed · items 0 of 0 queued helpers · probe answered · blocked: owner answers (Eli title, County result)
