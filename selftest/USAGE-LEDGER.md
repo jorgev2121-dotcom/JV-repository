@@ -451,3 +451,4 @@
 - 2026-11-30 18:18Z self-test pass185, ctx 457k, status allowed
 2026-12-01 00:43Z | allowed | seven_day | context 254k
 2026-12-01 01:44Z | allowed | seven_day | context 315k
+2026-12-01 02:43Z | allowed | seven_day | context 368k
