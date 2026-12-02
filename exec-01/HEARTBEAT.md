@@ -1251,3 +1251,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-12-02T05:19Z WATCH 05:16Z: Gmail 0, Outlook routine (Grok, golf promo, Facebook), panel inbox 0, Drive routine (new-day SILENT-SIGNOFF_2026-12-02); usage allowed. (cloud)
 - 2026-12-02T05:43Z RUNNER 05:41Z: usage allowed; panel inbox 0; heartbeat 1MjA9UCzc9RigtyEbh7bBbYsk2R2fl0FY. (cloud)
 - 2026-12-02T06:19Z WATCH 06:16Z (self-test hour): Gmail 0, Outlook 0 new since 05:19Z, panel inbox 0, Drive routine; PC heartbeat fresh (06:16:36Z); usage allowed; probe selftest-probe-2026120206 planted. (cloud)
+2026-12-02T06:43Z EXEC-01 alive, probe answered
