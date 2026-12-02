@@ -1711,3 +1711,6 @@ Check 1 PASS (panel inbox 0 new). Check 4 PASS (_UPTIME-HEARTBEAT.md modified 12
 
 ## pass194 RUNNER - 2026-12-02T12:43Z
 Check 2 PASS: probe 2026120212 answered 12:43Z. Result for 12Z run: checks 1,2,4,7,10 pass (5 of 5 run); 3,6,8,9 not run; 5 known failing.
+
+## pass195 WATCH - 2026-12-02T18:19Z
+Checks 1, 4, 7 and 10 PASS; probe selftest-probe-2026120218 planted 18:18Z, due at the 18:41Z RUNNER.
