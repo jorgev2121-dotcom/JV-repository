@@ -1396,3 +1396,4 @@
 2026-12-01T21:43Z · RUNNER 21:41Z · budget allowed · items 0 of 0 · queue: only owner-gated items · blocked: Eli title, County result
 2026-12-01T22:43Z · RUNNER 22:41Z · budget allowed · items 0 of 0 · queue: only owner-gated items · blocked: Eli title, County result
 2026-12-01T23:43Z · RUNNER 23:41Z · budget allowed · items 0 of 0 · queue: only owner-gated items · blocked: Grok-Google yes/no, Eli title, County result
+2026-12-02T00:43Z · RUNNER 00:41Z · budget allowed · items 0 of 0 · probe answered · blocked: Grok-Google yes/no, Eli title, County result
