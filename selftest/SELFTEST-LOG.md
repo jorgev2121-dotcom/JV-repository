@@ -1694,3 +1694,11 @@ Checked: 1, 2, 4, 7, 10. Not re-checked this pass: 3, 5, 6, 8, 9 (frugal).
 
 ## pass192 result - 2026-12-02T00:43Z
 - Check 2 probe selftest-probe-2026120200: PASS, answered at RUNNER 00:41Z (reply doc written, probe version 2)
+
+## pass193 - 2026-12-02T06:19Z (WATCH 06:16Z)
+- Check 1 panel inbox: PASS (0 new)
+- Check 2 probe: PLANTED selftest-probe-2026120206 v1, answer due at 06:41Z RUNNER
+- Check 4 PC alive: PASS (_UPTIME-HEARTBEAT.md modified 06:16:36Z, under 30 min)
+- Check 7 mail watch: PASS
+- Check 10 usage governor: PASS (allowed)
+- Checks 3,6,8,9 not run; Check 5 OCR known-failing since 10-05.
