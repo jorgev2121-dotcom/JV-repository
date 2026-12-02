@@ -1708,3 +1708,6 @@ Check 2 PASS: probe 2026120206 answered 06:43Z.
 
 ## pass194 - 2026-12-02T12:21Z (12Z self-test, WATCH half)
 Check 1 PASS (panel inbox 0 new). Check 4 PASS (_UPTIME-HEARTBEAT.md modified 12:11:27Z, ~9 min old, under 30). Check 7 PASS (mail watch ran both mailboxes). Check 10 PASS (usage allowed). Check 2 probe selftest-probe-2026120212 planted 12:18Z, due at 12:41Z RUNNER. Checks 3,6,8,9 not run; check 5 (OCR) known failing since 10-05.
+
+## pass194 RUNNER - 2026-12-02T12:43Z
+Check 2 PASS: probe 2026120212 answered 12:43Z. Result for 12Z run: checks 1,2,4,7,10 pass (5 of 5 run); 3,6,8,9 not run; 5 known failing.
