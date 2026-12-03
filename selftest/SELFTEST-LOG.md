@@ -1717,3 +1717,6 @@ Checks 1, 4, 7 and 10 PASS; probe selftest-probe-2026120218 planted 18:18Z, due 
 
 ## pass195 RUNNER - 2026-12-02T18:43Z
 Check 2 PASS: probe 2026120218 answered 18:43Z. Result for 18Z run: checks 1,2,4,7,10 pass (5 of 5 run); 3,6,8,9 not run; 5 known failing.
+
+## pass196 WATCH - 2026-12-03T00:19Z
+Checks 1, 4, 7 and 10 PASS (check 4: _UPTIME-HEARTBEAT.md modified 00:13:00Z, about 4 min old); probe selftest-probe-2026120300 planted 00:18Z, due at the 00:41Z RUNNER. Checks 3, 6, 8, 9 not run; 5 known failing.
