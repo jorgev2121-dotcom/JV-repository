@@ -1726,3 +1726,6 @@ Check 2 PASS: probe 2026120300 answered 00:43Z. Result for 00Z run: checks 1,2,4
 
 ## pass197 WATCH - 2026-12-03T06:19Z
 Checks 1, 4, 7 and 10 PASS (check 4: _UPTIME-HEARTBEAT.md modified 06:13:41Z, about 3 min old); probe selftest-probe-2026120306 planted 06:18Z, due at the 06:41Z RUNNER. Checks 3, 6, 8, 9 not run; 5 known failing.
+
+## pass197 RUNNER - 2026-12-03T06:43Z
+Check 2 PASS: probe 2026120306 answered 06:43Z. Result for 06Z run: checks 1,2,4,7,10 pass (5 of 5 run); 3,6,8,9 not run; 5 known failing.
