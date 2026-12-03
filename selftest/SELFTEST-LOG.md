@@ -1729,3 +1729,6 @@ Checks 1, 4, 7 and 10 PASS (check 4: _UPTIME-HEARTBEAT.md modified 06:13:41Z, ab
 
 ## pass197 RUNNER - 2026-12-03T06:43Z
 Check 2 PASS: probe 2026120306 answered 06:43Z. Result for 06Z run: checks 1,2,4,7,10 pass (5 of 5 run); 3,6,8,9 not run; 5 known failing.
+
+## pass198 WATCH - 2026-12-03T12:20Z
+Checks 1, 4, 7 and 10 PASS (check 4: _UPTIME-HEARTBEAT.md modified 12:14:56Z, about 5 min old); probe selftest-probe-2026120312 planted 12:19Z, due at the 12:41Z RUNNER. Checks 3, 6, 8, 9 not run; 5 known failing.
