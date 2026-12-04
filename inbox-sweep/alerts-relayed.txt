@@ -1210,3 +1210,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 2026-12-04T09:16Z WATCH: Gmail 1 (CARFAX recall, already held); Outlook 5 Grok automations (log only); Drive routine SILENT-SIGNOFF refresh; panel inbox 0; nothing relayed
 2026-12-04T10:16Z WATCH: Gmail 0; Outlook 4 (3 Grok automations, 1 Kohl's ad; log only); Drive routine SILENT-SIGNOFF refresh; panel inbox 0; nothing relayed
 2026-12-04T11:16Z WATCH: Gmail 0; Outlook 4 (2 Grok automations, 2 marketing; log only); Drive routine SILENT-SIGNOFF refresh; panel inbox 0; nothing relayed
+2026-12-04T12:16Z WATCH (self-test): Gmail 0; Outlook 2 (Miami-Dade legal notices digest, Grok automation; log only); Drive: routine SILENT-SIGNOFF refresh + daily Burn-Rate EXECUTED receipt (logged only); panel inbox 0; probe 2026120412 planted; nothing relayed
