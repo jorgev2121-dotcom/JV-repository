@@ -592,3 +592,4 @@
 | 2026-12-04T18:43Z | RUNNER | allowed | 0 helpers |
 | 2026-12-04T19:43Z | RUNNER | allowed | 0 helpers |
 | 2026-12-04T20:43Z | RUNNER | allowed | 0 helpers |
+2026-12-04T21:43Z RUNNER allowed seven_day no-change
