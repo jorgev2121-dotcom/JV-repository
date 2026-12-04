@@ -1204,3 +1204,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 2026-12-04T03:20Z WATCH 03:16Z: Gmail 0, Outlook 5 (Grok automations, Microsoft Store promo, Facebook) all routine; Outbox only SILENT-SIGNOFF refresh; panel 0; nothing relayed
 2026-12-04T04:20Z WATCH 04:16Z: Gmail 0, Outlook 3 (Grok automations, Google AI Studio promo) all routine; Outbox only SILENT-SIGNOFF refresh; panel 0; nothing relayed
 2026-12-04T05:20Z WATCH 05:16Z: Gmail 0, Outlook 3 (Grok automations, Hilton promo) routine; Outbox: new daily BLOCKER_SILENT-SIGNOFF_2026-12-04 (routine daily file) + old one refresh; panel 0; nothing relayed
+2026-12-04T06:20Z WATCH 06:16Z (self-test hour): Gmail 0, Outlook 2 (Grok automations only) routine; Outbox uptime files fresh + SILENT-SIGNOFF refresh; panel 0; probe planted; nothing relayed
