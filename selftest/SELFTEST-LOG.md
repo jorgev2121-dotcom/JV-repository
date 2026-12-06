@@ -1802,3 +1802,9 @@ Check 1: panel inbox new=0. Check 2: previous probe selftest-probe-2026120600 an
 Check 4: _UPTIME-HEARTBEAT.md modified 06:16:23Z (under 30 min) = PC alive. Check 10: governor allowed (seven_day).
 Probe planted: task-comments/selftest-probe-2026120606 (answer at 06:41Z RUNNER).
 pass209 RUNNER 2026-12-06T06:43Z: probe answered (round trip complete). Check 10 allowed.
+
+## pass210 WATCH 2026-12-06T12:20Z (UTC hour 12)
+Run: 1, 2, 4, 7, 10. 5 of 5 run passing. Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
+Check 1: panel inbox new=0. Check 2: previous probe selftest-probe-2026120606 answered. Check 7: last-mail-check 11:20Z (60 min, under 70).
+Check 4: _UPTIME-HEARTBEAT.md modified 12:16:24Z (under 30 min) = PC alive. Check 10: governor allowed (seven_day).
+Probe planted: task-comments/selftest-probe-2026120612 (answer at 12:41Z RUNNER).
