@@ -1789,3 +1789,8 @@ Run: 1, 2, 4, 7, 10. 5 of 5 run passing. Not run: 3, 6, 8, 9. Check 5 (OCR) know
 Check 4: _UPTIME-HEARTBEAT.md modified 18:16:14Z (under 30 min) = PC alive. Check 10: governor allowed (seven_day).
 Probe planted: task-comments/selftest-probe-2026120518 (answer at 18:41Z RUNNER).
 pass207 RUNNER 2026-12-05T18:43Z: probe answered (round trip complete). Check 10 allowed.
+
+## pass208 WATCH 2026-12-06T00:20Z (UTC hour 00)
+Run: 1, 2, 4, 7, 10. 5 of 5 run passing. Not run: 3, 6, 8, 9. Check 5 (OCR) known failing since 10-05.
+Check 4: _UPTIME-HEARTBEAT.md modified 00:16:21Z (under 30 min) = PC alive. Check 10: governor allowed (seven_day).
+Probe planted: task-comments/selftest-probe-2026120600 (answer at 00:41Z RUNNER).
