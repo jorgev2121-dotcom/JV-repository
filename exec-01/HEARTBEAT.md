@@ -1427,3 +1427,4 @@ Last beat: 2026-11-07T21:44Z (Drive 1vke8JunjzTEtNJOB01fmo3-XWZpLfS_z)
 - 2026-12-07T09:41Z RUNNER: panel new=0; governor allowed (seven_day); Drive heartbeat 1lzE25l1-q8AEJO0g0rscq_sXEYFqGGa5
 - 2026-12-07T10:41Z RUNNER: panel new=0; governor allowed (seven_day); Drive heartbeat 10mr5mzBiY3l2uT7q9w4jHpXS46QIYccX
 - 2026-12-07T11:41Z RUNNER: panel new=0; governor allowed (seven_day); Drive heartbeat 1W9ROGuFSBWN7TWCgXrdefyBchELUw49E
+- 2026-12-07T12:41Z RUNNER: panel new=1 (self-test probe, answered); governor allowed (seven_day); Drive heartbeat 1tg_RI-rILk8vk9NJVTUcsedWTpz1LVDn
