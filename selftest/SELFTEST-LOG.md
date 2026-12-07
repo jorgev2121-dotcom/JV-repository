@@ -1818,3 +1818,6 @@ pass210 RUNNER 2026-12-06T12:43Z: probe answered (round trip complete). Check 10
 
 ## pass213 — 2026-12-07T06:20Z
 5 of 5 run passing (checks 1, 2, 4, 7, 10). Check 4: _UPTIME-HEARTBEAT.md modified 06:16Z (PC alive). Check 10: allowed. Probe selftest-probe-2026120700 confirmed answered; probe selftest-probe-2026120706 planted for next RUNNER. Check 5 (OCR) known failure since 10-05; 3, 6, 8, 9 not run.
+
+## pass214 — 2026-12-07T12:20Z
+5 of 5 run passing (checks 1, 2, 4, 7, 10). Check 4: _UPTIME-HEARTBEAT.md modified 12:16Z (PC alive). Check 10: allowed (seven_day). Probe selftest-probe-2026120706 confirmed answered; probe selftest-probe-2026120712 planted for next RUNNER. Check 5 (OCR) known failure since 10-05; 3, 6, 8, 9 not run.
