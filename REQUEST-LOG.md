@@ -112,3 +112,5 @@ Columns: ID · time · window · his words (start) · interpretation · duplicat
 **2026-11-16 08:55 ET (routine trig_01YKD9ZHMDiKB4WN3gtEdazZ, report day: Monday after Sunday the 15th):** Nov 5 draft never sent; re-dated as the Nov 16 report (page v5). No new Town or owner email since Nov 5. Planner emails mention a Jorge–Miall call ~Nov 13 (not visible to cloud); flagged on the page. Owner ask moved to Nov 23. Status: WAITING ON JORGE (4th unsent report).
 
 **2026-11-25 (routine, report day):** no new Town or owner email since Nov 5; Nov 16 draft re-dated to Nov 25 (page v6), owner ask Dec 2. Fifth unsent report. Stop-or-send question re-asked.
+
+**2026-12-07 (routine, report day: Monday after Sat Dec 5):** no new Town or owner email since Nov 5; Nov 25 draft re-dated to Dec 7 (page v7), owner ask Dec 14. Sixth unsent report. Noted: GROK-FREEZE-01 typed by Jorge Nov 27 9:09 PM ET (Grok bot lane).
