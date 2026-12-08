@@ -1299,3 +1299,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 2026-12-08T02:20Z WATCH: Gmail 0, Outlook 4 (Grok automation x3, ChatGPT promo), panel 0 new, Drive own signoff only. Nothing relayed.
 2026-12-08T03:20Z WATCH: Gmail 0, Outlook 4 (Grok automation x3, Facebook notice), panel 0 new, Drive own signoff only. Nothing relayed.
 2026-12-08T04:20Z WATCH: Gmail 0, Outlook 4 (Grok automation x3, Facebook notice), panel 0 new, Drive own signoff only. Nothing relayed.
+2026-12-08T05:20Z WATCH: Gmail 0 (County sender excluded from Gmail query), Outlook 1 REAL: County inspection results INSP-BND-059121-2026 (Julia's Place probable) RELAYED once Gmail+push; panel 0 new; Drive own signoffs only.
