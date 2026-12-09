@@ -1845,3 +1845,4 @@ pass219 RUNNER 2026-12-08T18:42Z: probe answered (round trip complete). Check 10
 
 ## pass220 — 2026-12-09T00:17Z
 5 of 5 run passing (checks 1, 2, 4, 7, 10). Check 1: panel inbox new=0. Check 2: previous probe selftest-probe-2026120818 answered (18:42Z). Check 4: _UPTIME-HEARTBEAT.md modified 00:14Z (PC alive, 3 min). Check 7: last-mail-check 23:16Z (61 min, under 70). Check 10: allowed (seven_day). Probe selftest-probe-2026120900 planted for next RUNNER. Check 5 (OCR) known failure since 10-05; 3, 6, 8, 9 not run.
+pass220 RUNNER 2026-12-09T00:42Z: probe answered (round trip complete). Check 10 allowed.
