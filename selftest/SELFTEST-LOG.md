@@ -1875,3 +1875,4 @@ pass226 RUNNER 12:42Z: probe answered (round trip complete). Check 10 allowed.
 
 ## pass227 — 2026-12-10 18:17Z
 pass227 WATCH 18:17Z: checks 1,2,4,7,10 = 5 of 5 passed. Probe selftest-probe-2026121018 planted; RUNNER 18:41Z to answer.
+pass227 RUNNER 18:42Z: probe answered (round trip complete). Check 10 allowed.
