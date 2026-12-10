@@ -1861,3 +1861,4 @@ pass223 RUNNER 2026-12-09T18:41Z: probe answered (round trip complete). Check 10
 
 ## pass224 — 2026-12-10T00:17Z
 5 of 5 run passing (checks 1, 2, 4, 7, 10). Check 1: panel inbox new=0. Check 2: previous probe selftest-probe-2026120918 answered (18:41Z); new probe selftest-probe-2026121000 written. Check 4: _UPTIME-HEARTBEAT.md modified 00:12Z (PC alive, 5 min). Check 7: last-mail-check.txt 23:16Z (60 min, under 70). Check 10: governor allowed, seven_day, ctx 572906/1000000. Check 5 (OCR) known failure since 10-05. Checks 3, 6, 8, 9 not run.
+pass224 RUNNER 2026-12-10T00:41Z: probe answered (round trip complete). Check 10 allowed.
