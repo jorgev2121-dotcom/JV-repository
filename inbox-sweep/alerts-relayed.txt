@@ -1383,3 +1383,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 2026-12-11T22:17Z WATCH: nothing relayed. Held: Grok lanes (sync, copilot, protocol, repair), Citi and Microsoft Store promos, my own relay copy, BLOCKER_SILENT-SIGNOFF, BLOCKER_CODEX-PII (1PASSWORD-COUNT, PC-only re-upload).
 2026-12-11T23:17Z WATCH: nothing relayed. Held: Grok lanes (sync, copilot, protocol, repair), financial notice (credit union recurring payment processed, amount left out), City of Doral G20 notice, newsletters, DSW promo, BLOCKER_SILENT-SIGNOFF.
 2026-12-12T00:17Z WATCH (self-test hour): nothing relayed. Held: Grok repair watcher, Home Depot card and Liberty Mutual promos, BLOCKER_SILENT-SIGNOFF.
+2026-12-12T01:17Z WATCH: nothing relayed. Held: Grok lanes (copilot watcher, repair, sync), Capital One promo, LinkedIn, Railway newsletter, BLOCKER_SILENT-SIGNOFF.
