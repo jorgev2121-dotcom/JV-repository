@@ -1451,3 +1451,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 2026-12-14T18:17Z RELAYED once (Gmail 1a275c5679d8ade0 + push): Plaud review list built by PC (20 recordings, nothing filed); photos still blocked on iPhone Trust tap.
 2026-12-14T18:17Z HELD (details left out): Apple iCloud web sign-in notice (17:29Z). Grok lanes, Uber, Facebook, TikTok logged only.
 2026-12-14T19:17Z LOGGED ONLY: BLOCKER_CODEX_VTES_OWNER-APPROVALS_IPHONE-IMPORT-01_V1 (Codex lane, 231 bytes), REPLY-TO-CHAT_IPHONE-IMPORT-01_ACK (ack), Grok lanes, Salesforce/MSP Group marketing. Nothing new to relay; iPhone Trust tap still the open item.
+2026-12-14T20:17Z LOGGED ONLY: four Codex-lane BLOCKER files (three BLOCKER_CODEX-PII VIP-LIST refusals, one iCloud-sign-in-assist refusal; Codex lane declined, nothing executed), Grok lanes, TikTok, Amazon seller-rating, Home Depot card promo (no financial details kept). Nothing new to relay.
