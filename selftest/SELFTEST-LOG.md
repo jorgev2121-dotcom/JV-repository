@@ -1935,3 +1935,4 @@ pass241 RUNNER 06:42: probe answered (round trip complete). Check 10 allowed.
 
 ## pass242 — 2026-12-14 12:17Z
 pass242 WATCH 12:17: 5 of 5 run checks passing. (1) panel new=0. (2) previous probe 2026121406 answered. (4) _UPTIME-HEARTBEAT.md modified 12:16Z. (7) last-mail-check 60 min old. (10) governor allowed (seven_day). Probe selftest-probe-2026121412 planted; the 12:41Z RUNNER answers it.
+pass242 RUNNER 12:42: probe answered (round trip complete). Check 10 allowed.
