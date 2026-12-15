@@ -114,3 +114,5 @@ Columns: ID · time · window · his words (start) · interpretation · duplicat
 **2026-11-25 (routine, report day):** no new Town or owner email since Nov 5; Nov 16 draft re-dated to Nov 25 (page v6), owner ask Dec 2. Fifth unsent report. Stop-or-send question re-asked.
 
 **2026-12-07 (routine, report day: Monday after Sat Dec 5):** no new Town or owner email since Nov 5; Nov 25 draft re-dated to Dec 7 (page v7), owner ask Dec 14. Sixth unsent report. Noted: GROK-FREEZE-01 typed by Jorge Nov 27 9:09 PM ET (Grok bot lane).
+
+**2026-12-15 (routine, report day):** no new Town or owner email since Nov 5; Dec 7 draft re-dated to Dec 15 (page v8), owner ask Dec 22. Seventh unsent report.
