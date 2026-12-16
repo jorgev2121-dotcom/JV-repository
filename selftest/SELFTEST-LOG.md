@@ -1964,3 +1964,6 @@ pass248 RUNNER 00:42Z: probe 2026121600 answered (round trip complete). Check 10
 ## pass249 — 2026-12-16 06:17Z
 5 of 5 run checks passing (1 panel new=0; 2 probe 2026121600 answered; 4 UPTIME-HEARTBEAT modified 06:16Z; 7 last-mail-check 59 min old; 10 governor allowed). Not run: 3, 5, 6, 8, 9 (check 5 OCR known failure since 10-05). Probe 2026121606 planted; RUNNER 06:41Z answers it.
 pass249 RUNNER 06:42Z: probe 2026121606 answered (round trip complete). Check 10 allowed.
+
+## pass250 — 2026-12-16 12:17Z
+5 of 5 run checks passing (1 panel new=0; 2 previous probe 2026121606 answered; 4 _UPTIME-HEARTBEAT modified 12:16Z; 7 last-mail-check 11:17Z (60 min); 10 governor allowed seven_day). Probe 2026121612 planted. Not run: 3,5,6,8,9 (check 5 OCR known failure since 10-05).
