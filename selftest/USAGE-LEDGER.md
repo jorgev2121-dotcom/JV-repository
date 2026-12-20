@@ -988,3 +988,4 @@
 2026-12-20T18:42Z governor=allowed seven_day ctx=172870 (post-compaction; all state in repo logs)
 2026-12-20T19:17Z governor=allowed (WATCH, non-self-test hour)
 2026-12-20T19:42Z governor=allowed seven_day ctx=220055
+2026-12-20T20:17Z governor not checked (non-self-test hour); WATCH quiet
