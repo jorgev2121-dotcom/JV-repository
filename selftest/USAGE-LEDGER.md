@@ -1001,3 +1001,4 @@
 2026-12-21T04:42Z governor=allowed seven_day ctx=627541
 2026-12-21T05:42Z governor=allowed seven_day ctx=674669 (next: 06:16Z WATCH = self-test pass269, plant probe 2026122106)
 2026-12-21T06:17Z governor=allowed seven_day ctx=691183 (next: 06:41Z RUNNER answers probe 2026122106)
+2026-12-21T06:42Z governor=allowed seven_day ctx=721417 (compaction threshold 784000; all state in repo logs)
