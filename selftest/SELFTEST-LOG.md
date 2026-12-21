@@ -2041,3 +2041,4 @@ pass270 RUNNER 12:42: probe answered (round trip complete). Check 10 allowed.
 
 ## pass271 — 2026-12-21 18:17Z
 5 of 5 run checks passing (1 panel new=0; 2 previous probe 2026122112 answered 12:42Z; 4 _UPTIME-HEARTBEAT.md modified 18:12Z; 7 last-mail-check ~59 min old; 10 governor=allowed seven_day). Checks 3,5,6,8,9 not run (5 OCR known failure since 10-05). Probe 2026122118 planted; RUNNER 18:41Z answers.
+pass271 RUNNER 18:42: probe answered (round trip complete). Check 10 allowed.
