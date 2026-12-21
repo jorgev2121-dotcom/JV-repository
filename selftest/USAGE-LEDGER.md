@@ -1004,3 +1004,4 @@
 2026-12-21T06:42Z governor=allowed seven_day ctx=721417 (compaction threshold 784000; all state in repo logs)
 2026-12-21T07:42Z governor=allowed seven_day ctx=764196 (compaction threshold 784000, imminent; all state in repo logs; next: 08:16Z WATCH)
 2026-12-21T08:42Z governor=allowed seven_day ctx=181756 (post-compaction; next: 09:16Z WATCH)
+2026-12-21T09:42Z governor=allowed seven_day ctx=223641 (next: 10:16Z WATCH)
