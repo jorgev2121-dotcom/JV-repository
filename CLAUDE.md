@@ -537,3 +537,9 @@ within 30 days.**
 3. **Same address, new version.** Publish over the existing page so saved decisions and links carry over. Record the old version id in `OPEN-ITEMS.md` so it can be rolled back.
 4. **A fix that adds nothing new does not need a new number.** If it is unclear whether something is an enhancement, ask Jorge in one short question.
 5. **Open question (2026-10-25):** the panel's Change log has used its own "v67 to v70" counter on Oct 23, while the page title said v58. Jorge decides which counter is official. Until he says, the title number is the official one.
+
+---
+
+## 14. Notary blocks use square boxes
+
+**Owner directive NOTARY-SQUARE-BOXES-01, Jorge, 2026-12-21.** Any time a notary is used, every choice in the certificate is a square box (☐, U+2610). Never brackets. Wording and method: `.claude/skills/notary-block/SKILL.md`. Full directive: `OWNER-DIRECTIVE_NOTARY-SQUARE-BOXES-01_2026-12-21.md`.

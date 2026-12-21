@@ -12,3 +12,5 @@ It is written for Claude, but every rule applies to you unchanged. That includes
 The state lives in these files, not in any agent's memory. That is what makes the role replaceable.
 
 #TRK-2026-9952f
+
+**Notary documents:** square boxes (☐) for every notary choice, never brackets. See `OWNER-DIRECTIVE_NOTARY-SQUARE-BOXES-01_2026-12-21.md`.
