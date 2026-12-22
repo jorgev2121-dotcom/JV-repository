@@ -1029,3 +1029,4 @@
 2026-12-22T03:41Z governor=allowed seven_day ctx=523895 (next: 04:16Z WATCH; after 04:00Z BLOCKER_CODEX-PII re-upload rule applies only if one appears)
 2026-12-22T04:41Z governor=allowed seven_day ctx=564733 (next: 05:16Z WATCH)
 2026-12-22T05:42Z governor=allowed seven_day ctx=612068 (compaction at 784000; all state in repo logs; next: 06:16Z WATCH self-test pass273, plant probe 2026122206)
+2026-12-22T06:42Z governor=allowed seven_day ctx=664912 (compaction at 784000; all state in repo logs; next: 07:16Z WATCH)
