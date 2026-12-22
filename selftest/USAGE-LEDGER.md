@@ -1030,3 +1030,4 @@
 2026-12-22T04:41Z governor=allowed seven_day ctx=564733 (next: 05:16Z WATCH)
 2026-12-22T05:42Z governor=allowed seven_day ctx=612068 (compaction at 784000; all state in repo logs; next: 06:16Z WATCH self-test pass273, plant probe 2026122206)
 2026-12-22T06:42Z governor=allowed seven_day ctx=664912 (compaction at 784000; all state in repo logs; next: 07:16Z WATCH)
+2026-12-22T07:41Z governor=allowed seven_day ctx=705724 (compaction at 784000 near; all state in repo logs; next: 08:16Z WATCH)
