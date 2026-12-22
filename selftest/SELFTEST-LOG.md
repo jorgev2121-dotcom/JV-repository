@@ -2057,3 +2057,4 @@ passNNN→pass274 RUNNER 12:42: probe answered (round trip complete). Check 10 a
 
 ## pass275 — 2026-12-22 18:17Z
 5 of 5 run checks passing (1 panel new=0; 2 previous probe answered 12:42Z; 4 _UPTIME-HEARTBEAT fresh 18:16Z; 7 last-mail-check ~60 min; 10 governor allowed seven_day). Checks 3,5,6,8,9 not run (5 OCR known failure since 10-05). Probe selftest-probe-2026122218 planted; RUNNER 18:41Z answers.
+pass275 RUNNER 18:42: probe answered (round trip complete). Check 10 allowed.
