@@ -205,3 +205,4 @@ One line per arrival. Newest at the bottom. Written by the hourly watch, step 0.
 2026-12-18T23:17Z | TRK-2026-1667 (master TRK-2026-1310) Unit 29 | Pedro Fiallo 6:29 PM ET: will confirm once signed proposal copy received; asks Jorge 'reissue the proposal to the owner?'; Miguel 6:49 PM ET: sent to Cinde to sign | no new attachment | relayed to Jorge
 2026-12-21T17:18Z ARRIVAL: Miguel Zaldivar reply on Unit 29 thread (TRK-2026-1310) with one PDF (likely signed proposal; not opened). Pedro's reissue question still open. Not saved anywhere (RED, needs Jorge's yes).
 2026-12-22T16:17Z TRK-2026-1667 Unit 29: PLF signed/sealed set (9 PDFs) in Outlook mail from admin@plfengineers.com 10:34 AM ET, thread 'RE: C2026170181 ... TRK-2026-1310'. Arrivals note in Drive folder.
+2026-12-22T19:17Z Julia's Place bond release chain (Henry Piwko fwd), no attachments. Drive arrivals note created.
