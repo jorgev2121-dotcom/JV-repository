@@ -647,3 +647,9 @@ Full text: `OWNER-DIRECTIVE_UNIVERSAL-STANDARD-AND-ROLE-LOCK-01_2026-11-07.md`.
 - **Every document, program, report, form and order result is published as an artifact he can see**, backed up to Drive for all LLMs and listed on the VTES panel.
 - **Agent roles are locked.** Changing one needs Jorge to type 0000 (any device, LLM or agent), and the change is logged. 0000 is a stopper, not security.
 - **Never send or accept screenshots of passwords or card numbers.** 1Password stays the single source of truth.
+
+---
+
+## 14. Notary blocks use square boxes
+
+**Owner directive NOTARY-SQUARE-BOXES-01, Jorge, 2026-12-21.** Any time a notary is used, every choice in the certificate is a square box (☐, U+2610). Never brackets. Wording and method: `.claude/skills/notary-block/SKILL.md`. Full directive: `OWNER-DIRECTIVE_NOTARY-SQUARE-BOXES-01_2026-12-21.md`.
