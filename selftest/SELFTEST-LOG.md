@@ -2090,3 +2090,6 @@ pass282 RUNNER 12:42: probe answered (round trip complete). Check 10 allowed.
 ## pass283 — 2026-12-24 18:17Z
 5 of 5 run checks passing (1 panel new=0; 2 previous probe answered; 4 _UPTIME-HEARTBEAT fresh 18:12Z; 7 last-mail-check 59 min; 10 governor allowed). Probe selftest-probe-2026122418 planted; 18:41Z RUNNER answers it.
 pass283 RUNNER 18:41: probe answered (round trip complete). Check 10 allowed.
+
+## pass284 — 2026-12-25 00:17Z
+5 of 5 run checks passing (1 panel new=0; 2 previous probe answered; 4 _UPTIME-HEARTBEAT fresh 00:16Z; 7 last-mail-check 60 min; 10 governor allowed). Probe selftest-probe-2026122500 planted; 00:41Z RUNNER answers it.
