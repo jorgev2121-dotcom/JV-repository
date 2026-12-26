@@ -2121,3 +2121,4 @@ pass290 RUNNER 12:41: probe answered (round trip complete). Check 10 allowed.
 
 ## pass291 — 2026-12-26 18:17Z
 5 of 5 run checks passing (panel new=0; probe 2026122612 answered; _UPTIME-HEARTBEAT fresh 18:16Z; last-mail-check ~60 min; governor allowed seven_day). Checks 3,5,6,8,9 not run.
+pass291 RUNNER 18:41: probe answered (round trip complete). Check 10 allowed.
