@@ -2127,3 +2127,4 @@ pass291 RUNNER 18:41: probe answered (round trip complete). Check 10 allowed.
 5 of 5 run checks passing (panel new=0; previous probe answered; _UPTIME-HEARTBEAT fresh 00:16Z; last-mail-check ~60 min; governor allowed seven_day). Checks 3,5,6,8,9 not run (5 OCR known failure since 10-05).
 pass292 RUNNER 00:41: probe answered (round trip complete). Check 10 allowed.
 pass293 WATCH 06:17: 5 of 5 run checks passing (panel new=0; previous probe answered; _UPTIME-HEARTBEAT fresh 06:16; last-mail-check ~60 min; governor allowed seven_day). Checks 3,5,6,8,9 not run (5 OCR known failure since 10-05). Probe selftest-probe-2026122706 planted.
+pass293 RUNNER 06:41: probe answered (round trip complete). Check 10 allowed.
