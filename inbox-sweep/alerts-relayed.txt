@@ -1776,3 +1776,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 05:16Z WATCH: REAL RELAY: Drive EXECUTED_JOB_RAMBO-HAIKU_6-Month-Filing-POC (ran partly: 40,547-row metadata list, no email/OCR, nothing moved). Gmail 1a2bb145ae34f566 plus push. Grok lane mails logged only. panel new=0. Old question 'resend filing test job' now closed.
 06:16Z WATCH: no new real arrivals. Logged only: Grok lane mails, my own 05:16Z relay mail. panel new=0. No BLOCKER_CODEX-PII seen.
 07:16Z WATCH: no new real arrivals. Held, not opened, details left out: one Amazon shipping notice (retail order receipt). Logged only: Grok lane mails. panel new=0. No BLOCKER_CODEX-PII seen.
+08:16Z WATCH: no new real arrivals. Logged only: Grok lane mails (backlog blocked, source file missing, lane open). Amazon shipping notice already held earlier. panel new=0. No BLOCKER_CODEX-PII seen.
