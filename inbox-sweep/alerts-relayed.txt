@@ -1773,3 +1773,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 02:16Z WATCH: no new real arrivals. Logged only: Grok lane mails, Uber/gym/Facebook marketing and social. panel new=0.
 03:16Z WATCH: no new real arrivals. Logged only: Grok lane mails, Facebook tag. panel new=0.
 04:16Z WATCH: no new real arrivals. Logged only: Grok lane mails, Facebook/TikTok social. panel new=0. No BLOCKER_CODEX-PII seen.
+05:16Z WATCH: REAL RELAY: Drive EXECUTED_JOB_RAMBO-HAIKU_6-Month-Filing-POC (ran partly: 40,547-row metadata list, no email/OCR, nothing moved). Gmail 1a2bb145ae34f566 plus push. Grok lane mails logged only. panel new=0. Old question 'resend filing test job' now closed.
