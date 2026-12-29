@@ -900,3 +900,9 @@ Do: (1) look at what started mshta and iPSMonitor (Task Scheduler, Startup apps,
 Done means: the reply file exists naming what started each one. Not done = unverified.
 Closing question for the desktop: what started mshta and iPSMonitor?
 UPDATE to item 42 (cloud, 2026-11-25 22:18Z): the PC restarted at 4:25 PM ET (the uptime file now says "PC turned on at 04:25:44 PM", awake 0.84 hours; it had been up 18 days). The 10 new process names appeared about 12 minutes later, which fits a normal start-up. So this is probably explained. Still do the one look at what started mshta and iPSMonitor, and also say in one line why the PC restarted (Windows update or Jorge). Closing question for the desktop: why did the PC restart at 4:25 PM ET?
+
+## 43. Brother 3770 color printer: black streak at the paper edge, Jorge's own note 12-29 10:39 AM ET · cloud note 2026-12-29 16:2xZ · 🖥️ DESKTOP (GREEN: look and report only; any change needs Jorge's yes)
+Why: Jorge emailed himself at 10:39 AM ET Tue 12-29: the Brother 3770 color printer leaves a black streak at the edge of the paper, and he thinks it may have been programmed in. This fits the 12-28 print tries that stalled (14598 and 10980 Unit 29).
+Do: (1) look at the printer's default settings on the PC (paper size, borderless or margin setting, quality and color profile, any saved preset) and note anything unusual; (2) say in plain words what you saw and what two likely fixes are (a driver setting change, or head or roller cleaning from the printer's own menu); (3) write that to VTES-Outbox as REPLY-TO-CHAT_BROTHER-STREAK_<date>.md and ask Jorge one yes before any setting is changed. Print nothing. Change no setting yourself.
+Done means: the reply file exists. Not done = unverified.
+Closing question for the desktop: what do the printer's default margin and quality settings say?
