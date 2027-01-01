@@ -1883,3 +1883,4 @@ WATCH: no push (4:2x AM ET Tue). Quiet: Outbox only a routine EXECUTED_CODEX att
 16:16Z WATCH: nothing to relay. Grok lane mails, a city New Year greeting, a hotel newsletter, social and theater promos logged only. Gmail {}; Drive {}; panel new=0.
 17:16Z WATCH: nothing to relay. Grok lane mails, cruise/theater promos, social notice logged only. One card-issuer statement-ready notice held unopened, details left out (rule: financial notices held). Gmail {}; Drive {}; panel new=0.
 18:16Z WATCH: nothing to relay. Grok lane mails (source-missing, lane-open, Outlook blocked) and a charity holiday video mail logged only. Gmail {}; Drive {}; panel new=0. Self-test pass315 run.
+19:16Z WATCH: relayed once (Gmail 1a2d2aeeb619f68d + push): PC charter-propagation BLOCKER, two agent rules files not pointing at master file; nothing changed. Grok mails, Facebook, Quicken promo, MSP Group promo logged only. Gmail {}; panel new=0.
